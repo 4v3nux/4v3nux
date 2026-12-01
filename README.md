@@ -17,7 +17,6 @@
   <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/>
   <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/>
 </p>
 
