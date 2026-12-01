@@ -1,9 +1,8 @@
 # Hey, I'm Avenux
 ### Developer, programmer
 
-- 📫 How to reach me **avenux@avenux.ru**
-
-- 📝 My personal website **[https://avenux.ru/](https://avenux.ru/)**
+- How to reach me **avenux@avenux.ru**
+- My personal website **[https://avenux.ru/](https://avenux.ru/)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
