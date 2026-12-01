@@ -6,7 +6,6 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://github.com/4v3nux" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="4v3nux" height="30" width="40" /></a>
 <a href="https://instagram.com/4v3nux" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="4v3nux" height="30" width="40" /></a>
 <a href="https://youtube.com/channel/UCm-BRr6SD-UiqW4F0upSheg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="channel/UCm-BRr6SD-UiqW4F0upSheg" height="30" width="40" /></a>
 </p>
